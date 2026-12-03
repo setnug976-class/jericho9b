@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jericho's Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./assets/portfolio (3).png" alt="Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hero" style="font-size: 20px;">Home</a></li>
+                <li><a href="#about" style="font-size: 20px;">Who Am I</a></li>
+                <li><a href="#projects" style="font-size: 20px;">My Projects</a></li>
+                <li><a href="#contact" style="font-size: 20px;">Contact Me</a></li>
+            </ul>
+        </nav>
+        <a href="#contact">
+            <button class="btn-hire" style="font-size: 20px;">Hire Me Now!</button>
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="left-hero">
+            <h3>Hello,</h3>
+            <h1>I'm</h1>
+            <h1><span class="jericho-span">Jericho</span></h1>
+            <p>I'm a Graphic Designer, ML Engineer and also a Technology Enthusiast</p>
+            <a href="#about">
+                <button class="btn-explore">Know Me More</button>
+            </a>
+        </div>
+        <div class="right-hero">
+            <img src="./assets/Untitled design (8).png" alt="Jericho">
+        </div>
+    </section>
+
+    <!--About-->
+    <section id="about">
+        <a href="#hero" class="btn-home" aria-label="Home">
+            <img src="./assets/home.png" alt="Home">
+        </a>
+        <div class="left-about">
+            <h1>Who Am I?</h1>
+            <p>I'm Jericho, and I combine coding with creative design 
+                to craft beautiful and high-performing digital products.</p> 
+            <p>Driven by an ambition in Machine Learning, every solution 
+                is built to integrate intelligent, data-driven features</p> <p>for a 
+                modern user experience.</p>
+            <ul>
+                <li><strong>School:</strong> SMPK ORA et LABORA</li>
+                <li><strong>Hobby:</strong> Designing, Coding, Clipping, and Doing Sports</li>
+                <li><strong>First Languange:</strong> Indonesian and Bataknese</li>
+            </ul>
+        </div>
+        <div class="right-about">
+            <div class="card">
+                <h3>Enthusiast With Technology</h3>
+                <p>I have a much enthusiast with technology, especially AI and Coding, because I love to learn something. I love learning how technology works and discovering new possibilities.</p>
+            </div>
+            <div class="card">
+                <h3>Graphic Design</h3>
+                <p>I love designing something with my computer, because designing is kind of easy and entertain me. I enjoy creating visual designs and exploring my creativity through colors, layouts, and typography. I'm always excited to learn new design techniques and improve my skills.</p>
+            </div>
+            <div class="card">
+                <h3>Machine Learning</h3>
+                <p>I'm interested in Machine Learning and how computers can learn from data. I enjoy exploring how AI works and hope to develop intelligent technologies in the future.</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <a href="#hero" class="btn-home" aria-label="Home">
+            <img src="./assets/home.png" alt="Home">
+        </a>
+        <h1>My Projects</h1>
+        <div class="project-cards">
+            <div class="project-card">
+                <img src="./assets/VenatorX9 Img.png" alt="project-1">
+                <h3>Project 1</h3>
+            </div>
+            <div class="project-card">
+                <img src="./assets/Apple Watch.png" alt="project-2">
+                <h3>Project 2</h3>
+            </div>
+            <div class="project-card">
+                <img src="./assets/Dont judge a book by its cover.png" alt="project-3">
+                <h3>Project 3</h3>
+            </div>
+            <div class="project-card">
+                <img src="./assets/(Indonesian) (English) (Indon….png" alt="project-4">
+                <h3>Project 4</h3>
+            </div>
+            <div class="project-card">
+                <img src="./assets/Infografis Klepon .png" alt="project-5">
+                <h3>Project 5</h3>
+            </div>
+            <div class="project-card">
+                <img src="./assets/KARHUTLA Jericho 9B15.png" alt="project-6">
+                <h3>Project 6</h3>
+            </div>
+        </div>        
+    </section>
+ <!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-info">
+    <h2>Want to chat or work together?</h2>
+    <p>Send me a message using the form, or reach me directly through one of the links below.</p>
+    <ul class="contact-list">
+      <li><a href="#">siallagan.jericho@gmail.com</a></li>
+      <li><a href="https://instagram.com/bleh_juga">@bleh_juga</a></li>
+      <li><a href="https://wa.me/6281324555651">WhatsApp</a></li>
+      <li><a href="https://www.linkedin.com/in/setnug76">LinkedIn</a></li>
+    </ul>
+  </div>
+
+  <form class="contact-form" action="mailto:siallagan.jericho@gmail.com" method="post" enctype="text/plain">
+    <h3>Send a message</h3>
+    <div class="field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="btn">Send message</button>
+  </form>
+  <a href="#hero" class="btn-home" aria-label="Home">
+            <img src="./assets/home.png" alt="Home">
+        </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h3>Jericho A.S.</h3>
+    <h5>&copy; 2026 Jericho. Grade 9B, OeL BSD Junior High School.</h5>
+</footer>
